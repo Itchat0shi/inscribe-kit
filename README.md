@@ -1,6 +1,6 @@
 # Inscribe Kit
 
-Unisat inscription framework for PHP. Users drop a file, enter their Bitcoin address, get a QR code to pay, and receive an on-chain inscription.
+Unisat inscription framework for PHP. Users selects a file, enter their Bitcoin address, get a QR code to pay, and receive an on-chain inscription.
 
 ## Files
 
