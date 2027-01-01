@@ -11,6 +11,9 @@ Unisat inscription framework for PHP. Users drop a file, enter their Bitcoin add
 | `order-detail.php` | Fetches inscription ID / txid for an order |
 | `estimate.php` | Pre-submit fee estimate (AJAX) |
 | `status.php` | Post-payment status check (AJAX) |
+| `env.php` | Loads `.env` file into environment (for non-Railway deployments) |
+| `.env.example` | Template for your environment variables |
+| `.gitignore` | Excludes `.env` from version control |
 
 ## Setup
 
@@ -26,4 +29,4 @@ Edit the top of **`index.php`**:
 
 ```php
 $DEV_FEE = 1000;          // your cut in sats (1000 ≈ $0.50 at $50k/BTC)
-$OUTPUT_VALUE = 546;      // dust output to the inscription UTXO   
+$OUTPUT_VALUE = 333;      // dust output to the inscription UTXO   
